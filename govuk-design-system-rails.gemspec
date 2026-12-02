@@ -16,7 +16,7 @@ Gem::Specification.new do |s|
   }
   s.files = %w[govuk-design-system-rails.gemspec README.md LICENSE] + Dir["{app,lib}/**/*"]
   s.test_files = Dir["spec/**/*"]
-  s.required_ruby_version = ">= 3.3"
+  s.required_ruby_version = ">= 3.3.14"
 
   s.add_development_dependency "compare-xml", "~> 0.66"
   s.add_development_dependency "erb_lint", "~> 0.9.0"
